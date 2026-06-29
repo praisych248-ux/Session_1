@@ -1,0 +1,18 @@
+print("Hello,Instagram world")
+
+
+
+#app use cases:
+print("Instagram - Python can analyze user engagement and recommend content.")
+
+print("YouTube - Python can recommend videos based on watch history.")
+
+print("WhatsApp - Python can analyze message statistics and user activity.")
+
+
+#print python version:
+import sys
+print("Hello,Instagaram world")
+print("Python version")
+print(sys.version)
+
